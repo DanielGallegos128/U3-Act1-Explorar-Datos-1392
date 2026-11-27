@@ -1,6 +1,6 @@
 import pandas as pd
 import os
-
+# Daniel Gallegos NC 1392
 # URL del conjunto de datos
 url = "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/titanic.csv"
 

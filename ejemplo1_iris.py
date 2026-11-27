@@ -1,6 +1,6 @@
 import pandas as pd
 import os
-#Alexander Salazar nc = 0139
+# Daniel Gallegos NC 1392
 #URL del data set publico para leer datos de iris.csv
 url = "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv"
 # Descargar y cargar el CSV
